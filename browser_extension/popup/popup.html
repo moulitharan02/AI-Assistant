@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FocusAI</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="title">FocusAI</div>
+      <div class="muted">Local-only browser monitor</div>
+
+      <div class="section">
+        <label class="label" for="backendUrl">Backend URL</label>
+        <input id="backendUrl" class="input" placeholder="http://127.0.0.1:8000" />
+        <button id="save" class="btn">Save</button>
+        <div id="status" class="status"></div>
+      </div>
+    </div>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
+
